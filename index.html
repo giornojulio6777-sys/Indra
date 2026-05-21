@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CYBER WORDLE</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="container">
+
+    <header>
+
+        <h1>⚡ CYBER WORDLE</h1>
+        <p class="subtitle">Guess The English Word</p>
+
+        <div class="difficulty-box">
+
+            <select id="difficulty">
+
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+
+            </select>
+
+        </div>
+
+    </header>
+
+    <section class="stats">
+
+        <div class="card">
+            <h3>Score</h3>
+            <span id="score">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Combo</h3>
+            <span id="combo">x1</span>
+        </div>
+
+        <div class="card">
+            <h3>XP</h3>
+            <span id="xp">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Level</h3>
+            <span id="level">1</span>
+        </div>
+
+        <div class="card timer-card">
+            <h3>Timer</h3>
+            <span id="timer">60</span>
+        </div>
+
+    </section>
+
+    <section class="hint-box">
+
+        <h2>Hint</h2>
+
+        <p id="hintText">
+            Category / clue appears here...
+        </p>
+
+    </section>
+
+    <section class="game-board">
+
+        <div id="board"></div>
+
+    </section>
+
+    <section class="keyboard">
+
+        <div class="row">
+            <button>Q</button>
+            <button>W</button>
+            <button>E</button>
+            <button>R</button>
+            <button>T</button>
+            <button>Y</button>
+            <button>U</button>
+            <button>I</button>
+            <button>O</button>
+            <button>P</button>
+        </div>
+
+        <div class="row">
+            <button>A</button>
+            <button>S</button>
+            <button>D</button>
+            <button>F</button>
+            <button>G</button>
+            <button>H</button>
+            <button>J</button>
+            <button>K</button>
+            <button>L</button>
+        </div>
+
+        <div class="row">
+
+            <button class="special" id="enterBtn">
+                ENTER
+            </button>
+
+            <button>Z</button>
+            <button>X</button>
+            <button>C</button>
+            <button>V</button>
+            <button>B</button>
+            <button>N</button>
+            <button>M</button>
+
+            <button class="special" id="deleteBtn">
+                ⌫
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="controls">
+
+        <button id="restartBtn">
+            Restart Game
+        </button>
+
+    </section>
+
+    <section class="achievement-box">
+
+        <h2>Achievements 🏆</h2>
+
+        <ul id="achievementList">
+
+            <li>No achievements yet...</li>
+
+        </ul>
+
+    </section>
+
+    <section class="leaderboard">
+
+        <h2>Leaderboard</h2>
+
+        <ol id="leaderboardList"></ol>
+
+    </section>
+
+</div>
+
+<!-- MODAL -->
+
+<div class="modal hidden" id="modal">
+
+    <div class="modal-content">
+
+        <h2 id="modalTitle">YOU WIN</h2>
+
+        <p id="modalText">
+            Great Job!
+        </p>
+
+        <button id="continueBtn">
+            Continue
+        </button>
+
+    </div>
+
+</div>
+
+<!-- AUDIO -->
+
+<audio id="correctSound"
+src="sounds/correct.mp3"></audio>
+
+<audio id="wrongSound"
+src="sounds/wrong.mp3"></audio>
+
+<audio id="winSound"
+src="sounds/win.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
