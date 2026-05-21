@@ -56,7 +56,7 @@ const words = [
 {word:"DEVIL",hint:"Evil being"},
 {word:"CANDY",hint:"Sweet snack"},
 {word:"FRIES",hint:"Potato snack"},
-{word:"BURGER",hint:"Fast food"},
+{word:"INDRA",hint:"Handsome People"},
 {word:"DONUT",hint:"Sweet ring snack"},
 {word:"MOVIE",hint:"Cinema entertainment"},
 {word:"ACTOR",hint:"Performer"},
